@@ -1,0 +1,27 @@
+{
+  "name": "yangmao-magpie-devin-image-history",
+  "version": "0.1.26-local-image-history.4",
+  "description": "Local image history for Devin through Magpie, maintained by Yangmao.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "image-history.mjs",
+    "image-history.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "devin",
+    "windsurf"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PigeonAI-Yang/yangmao-magpie-devin-image-history.git"
+  }
+}
